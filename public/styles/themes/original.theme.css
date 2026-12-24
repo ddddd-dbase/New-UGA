@@ -1,0 +1,32 @@
+:root {
+  --clr-surface-light: hsl(0, 0%, 100%);
+  --clr-surface-dark: hsl(0, 0%, 0%);
+  --clr-surface-gray: hsl(0, 0%, 56%);
+
+  --clr-surface-0: hsla(0, 0%, 0%, 80%);
+  --clr-surface-1: hsl(0, 0%, 20%);
+
+  --clr-primary-0: hsl(115, 100%, 50%);
+  --clr-primary-1: hsl(115, 100%, 65%);
+  
+  --clr-shadow-0: hsla(115, 100%, 50%, 60%);
+
+  --clr-seman-err: hsl(0, 100%, 50%);
+
+  --clr-border-primary: hsl(115, 100%, 35%);
+
+  --window-transition-duration: 350ms;
+
+  --particle-animation-speed: 2,
+    --particle-animation: true,
+    --particle-node-color: #fff,
+    --particle-line-color: #fff,
+    --particle-line-distance: 180,
+    --particle-line-width: 1,
+    --particle-node-size: 3,
+    --particle-random-node-size: true,
+    --particle-node-animate-opacity: true,
+    --particle-node-opacity: 0.7,
+    --particle-line-animate-opacity: true,
+    --particle-line-opacity: 0.5,
+}
